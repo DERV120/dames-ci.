@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151d">
+  <title>DAMES CI — Jeu de dames</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">D</span><span>DAMES <b>CI</b></span></a>
+    <span class="mode-pill"><i></i> MODE TEST</span>
+  </header>
+
+  <main class="layout">
+    <section class="intro">
+      <p class="eyebrow">LE JEU DE DAMES, EN LIGNE</p>
+      <h1>À toi de jouer.</h1>
+      <p class="sub">Un premier aperçu jouable de DAMES CI. Les crédits affichés sont fictifs et ne peuvent pas être retirés.</p>
+    </section>
+
+    <section class="dashboard">
+      <article class="wallet panel">
+        <div>
+          <p class="muted">PORTEFEUILLE DE TEST</p>
+          <div class="balance"><span id="balance">1 000</span><small>crédits</small></div>
+        </div>
+        <span class="wallet-icon">◈</span>
+      </article>
+      <article class="stake panel">
+        <div><p class="muted">MISE DE TEST</p><strong>100 <small>crédits / joueur</small></strong></div>
+        <div><p class="muted">POT DE DÉMONSTRATION</p><strong>200 <small>crédits</small></strong></div>
+      </article>
+    </section>
+
+    <section class="game panel">
+      <div class="game-head">
+        <div><p class="muted">PARTIE D'ENTRAÎNEMENT</p><h2>Plateau international · 10 × 10</h2></div>
+        <span id="turnBadge" class="turn-badge">Aux blancs de jouer</span>
+      </div>
+      <div class="players">
+        <div class="player"><span class="avatar white-avatar">B</span><div><b>Joueur blanc</b><small>Vous pouvez commencer</small></div></div>
+        <div class="versus">VS</div>
+        <div class="player right"><span class="avatar black-avatar">N</span><div><b>Joueur noir</b><small>Entraînement local</small></div></div>
+      </div>
+      <div class="board-wrap"><div id="board" class="board" aria-label="Plateau de dames"></div></div>
+      <div class="game-controls">
+        <p id="message" role="status">Sélectionnez un pion blanc pour voir ses déplacements.</p>
+        <button id="newGame" class="primary">Nouvelle partie</button>
+      </div>
+      <p class="rules-note">Prototype local : les deux couleurs se jouent sur cet écran. La connexion à un adversaire distant sera ajoutée à l'étape suivante.</p>
+    </section>
+
+    <section class="bottom-grid">
+      <article class="panel info"><span class="info-icon">✓</span><div><b>Crédits fictifs</b><p>Solde de démonstration, sans valeur monétaire.</p></div></article>
+      <article class="panel info"><span class="info-icon">↗</span><div><b>Paiements futurs</b><p>Wave et Orange Money non activés. Aucune transaction réelle.</p></div></article>
+    </section>
+    <footer>© DAMES CI · Version prototype · Jeu de démonstration</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

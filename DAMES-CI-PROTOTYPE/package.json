@@ -1,0 +1,10 @@
+{
+  "name": "dames-ci",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DAMES CI - prototype de jeu de dames en ligne",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.21.2" }
+}
